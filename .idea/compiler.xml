@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <bytecodeTargetLevel>
+      <module name="Problem2" target="25" />
+      <module name="Problem2.main" target="25" />
+      <module name="Problem2.test" target="25" />
+      <module name="Problem3" target="25" />
+      <module name="Problem3.main" target="25" />
+      <module name="Problem3.test" target="25" />
+    </bytecodeTargetLevel>
+  </component>
+</project>

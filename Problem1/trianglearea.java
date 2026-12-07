@@ -1,5 +1,5 @@
 import java.util.Scanner;
-class trianglearea {
+public class trianglearea {
     public static void main(String[] args){
         double base, height;
         Scanner input = new Scanner(System.in);
